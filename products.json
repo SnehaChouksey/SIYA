@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "name": "Classic White Tee",
+    "description": "A timeless white crew-neck t-shirt made from 100% organic cotton. Soft, breathable, and perfect for everyday wear.",
+    "price": 24.99,
+    "category": "mens-tops",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "imageUrl": "https://picsum.photos/seed/white-tee/400/500"
+  },
+  {
+    "id": "2",
+    "name": "Slim Fit Chinos",
+    "description": "Modern slim-fit chino trousers in a versatile khaki tone. Ideal for both casual and smart-casual occasions.",
+    "price": 59.99,
+    "category": "mens-bottoms",
+    "sizes": ["28", "30", "32", "34", "36", "38"],
+    "imageUrl": "https://picsum.photos/seed/chinos/400/500"
+  },
+  {
+    "id": "3",
+    "name": "Floral Wrap Blouse",
+    "description": "A feminine wrap-style blouse featuring a vibrant floral print. Lightweight fabric with a flattering V-neckline.",
+    "price": 39.99,
+    "category": "womens-tops",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "imageUrl": "https://picsum.photos/seed/floral-blouse/400/500"
+  },
+  {
+    "id": "4",
+    "name": "High-Waist Skinny Jeans",
+    "description": "Classic high-waisted skinny jeans in dark indigo wash. Stretchy denim blend for all-day comfort.",
+    "price": 69.99,
+    "category": "womens-bottoms",
+    "sizes": ["24", "26", "28", "30", "32", "34"],
+    "imageUrl": "https://picsum.photos/seed/skinny-jeans/400/500"
+  },
+  {
+    "id": "5",
+    "name": "Striped Linen Shirt",
+    "description": "A relaxed-fit striped linen shirt, perfect for warm weather. Breathable fabric with a classic button-down collar.",
+    "price": 49.99,
+    "category": "mens-tops",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "imageUrl": "https://picsum.photos/seed/linen-shirt/400/500"
+  },
+  {
+    "id": "6",
+    "name": "Jogger Sweatpants",
+    "description": "Comfortable men's jogger sweatpants with an elastic waistband and tapered leg. Great for workouts or lounging.",
+    "price": 44.99,
+    "category": "mens-bottoms",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "imageUrl": "https://picsum.photos/seed/joggers/400/500"
+  },
+  {
+    "id": "7",
+    "name": "Ribbed Knit Crop Top",
+    "description": "Trendy ribbed knit crop top with a fitted silhouette. Available in a warm camel hue — pairs perfectly with high-waist bottoms.",
+    "price": 29.99,
+    "category": "womens-tops",
+    "sizes": ["XS", "S", "M", "L"],
+    "imageUrl": "https://picsum.photos/seed/crop-top/400/500"
+  },
+  {
+    "id": "8",
+    "name": "A-Line Midi Skirt",
+    "description": "Elegant A-line midi skirt in a soft sage green. Flowy fabric with a hidden side zipper for a clean finish.",
+    "price": 54.99,
+    "category": "womens-bottoms",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "imageUrl": "https://picsum.photos/seed/midi-skirt/400/500"
+  },
+  {
+    "id": "9",
+    "name": "Graphic Print Hoodie",
+    "description": "Oversized hoodie featuring a bold graphic print on the back. Made from a cosy cotton-fleece blend with a kangaroo pocket.",
+    "price": 64.99,
+    "category": "mens-tops",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "imageUrl": "https://picsum.photos/seed/graphic-hoodie/400/500"
+  },
+  {
+    "id": "10",
+    "name": "Wide-Leg Palazzo Pants",
+    "description": "Flowing wide-leg palazzo pants in a rich burgundy. Elasticated waist for an effortless fit, perfect for a night out.",
+    "price": 62.99,
+    "category": "womens-bottoms",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "imageUrl": "https://picsum.photos/seed/palazzo-pants/400/500"
+  }
+]
