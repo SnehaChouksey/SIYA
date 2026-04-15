@@ -1,21 +1,14 @@
 import Link from "next/link";
 import products from "../products.json";
 import ProductCard from "./components/ProductCard";
+import Header from "./components/Header";
 
 const featured = products.slice(0, 4);
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-stone-50 font-[family-name:var(--font-geist-sans)]">
-      {/* Nav */}
-      <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
-          <Link href="/" className="text-2xl font-extrabold tracking-tight text-indigo-700">SIYA</Link>
-          <nav className="flex gap-6 text-sm font-medium text-gray-600">
-            <Link href="/products" className="hover:text-indigo-600 transition-colors">Shop All</Link>
-          </nav>
-        </div>
-      </header>
+      <Header />
 
       {/* Hero */}
       <section className="relative bg-gradient-to-br from-indigo-600 to-purple-700 text-white py-20 sm:py-32 px-4">

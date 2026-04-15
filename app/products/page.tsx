@@ -1,9 +1,9 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import Link from "next/link";
 import products from "../../products.json";
 import ProductCard from "../components/ProductCard";
+import Header from "../components/Header";
 
 const CATEGORIES = [
   { value: "", label: "All Categories" },
@@ -44,15 +44,7 @@ export default function ProductsPage() {
 
   return (
     <div className="min-h-screen bg-stone-50 font-[family-name:var(--font-geist-sans)]">
-      {/* Nav */}
-      <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
-          <Link href="/" className="text-2xl font-extrabold tracking-tight text-indigo-700">SIYA</Link>
-          <nav className="flex gap-6 text-sm font-medium text-gray-600">
-            <Link href="/products" className="text-indigo-600 font-semibold">Shop All</Link>
-          </nav>
-        </div>
-      </header>
+      <Header activeHref="/products" />
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-2">All Products</h1>
@@ -60,7 +52,6 @@ export default function ProductsPage() {
 
         {/* Filters */}
         <div className="flex flex-wrap gap-3 mb-8">
-          {/* Category */}
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
@@ -71,7 +62,6 @@ export default function ProductsPage() {
             ))}
           </select>
 
-          {/* Size */}
           <select
             value={size}
             onChange={(e) => setSize(e.target.value)}
@@ -83,7 +73,6 @@ export default function ProductsPage() {
             ))}
           </select>
 
-          {/* Price */}
           <select
             value={priceRange}
             onChange={(e) => setPriceRange(e.target.value)}
@@ -104,7 +93,6 @@ export default function ProductsPage() {
           )}
         </div>
 
-        {/* Grid */}
         {filtered.length > 0 ? (
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
             {filtered.map((product) => (
@@ -124,7 +112,6 @@ export default function ProductsPage() {
         )}
       </main>
 
-      {/* Footer */}
       <footer className="bg-gray-900 text-gray-400 text-sm py-10 mt-12">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-white font-bold text-lg mb-2">SIYA</p>
